@@ -3,6 +3,14 @@
 Juego en Java para dos jugadores, con servidor, clientes, sockets TCP e hilos.
 El servidor controla las jugadas y puede manejar varias partidas al mismo tiempo.
 
+## Compilar
+
+Se necesita JDK 11 o superior. Desde la carpeta del proyecto:
+
+```powershell
+javac -encoding UTF-8 --release 11 -d out src/redes/*.java
+```
+
 ## Jugar
 
 Primero iniciar el servidor en una terminal:
@@ -36,6 +44,4 @@ Para cerrar el servidor, presionar Ctrl+C.
 ## Archivos
 
 - `src/redes`: codigo del cliente, servidor y logica del juego.
-- `pruebas/redes`: pruebas de las reglas y las conexiones.
-- `out/redes`: archivos compilados; se generan al compilar.
-- `compilar.ps1`: alternativa para compilar desde PowerShell, si permite scripts.
+- `out/redes`: archivos que genera Java al compilar. No se editan ni se suben al repositorio.
